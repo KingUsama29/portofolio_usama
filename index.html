@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+15&family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    
+    <header>
+        <nav>
+            <div class="logo">USAMA<br>5230311034</div>
+            <div class="time">WORLD<br>1 - 2</div>
+            <div class="time">TIME<br><p id="clock"></p></div>
+            <ul class="nav-menu">
+                <li><img src="img/coin.png" width="20"><a href="#home">Home</a></li>
+                <li><img src="img/coin.png" width="20"><a href="#about">About Me</a></li>
+                <li><img src="img/coin.png" width="20"><a href="#creation">Creation</a></li>
+                <li><img src="img/coin.png" width="20"><a href="#contact">Contact Me</a></li>
+            </ul>
+            <div class="hamburger" onclick="toggleMenu()">☰</div>
+        </nav>
+    </header>
+    <audio autoplay loop>
+        <source src="audio/mario_theme.mp3" type="audio/mpeg">
+    </audio>
+    <section id="home">
+        <video autoplay loop muted playsinline class="backgorund-clip">
+            <source src="img/awan.mp4" type="video/mp4">
+        </video>
+        <div class="container title-wrapper">
+            <p class="title">Halo, Aku Usama Fadlilah</p>
+            <p class="sub-title1">SENANG BANGET BISA BERBAGI KARYA-KARYAKU DISINI.</p>
+            <a href="my_cv/CV_UsamaFadlilah_FullstackDeveloper.pdf" class="download_cv" download>
+                <button>Download CV</button>
+            </a>
+        </div>
+    </section>
+    
+    <section id="about">
+        <div class="container">
+            <div class="title-wrapper">
+                <h2 class="sub-title title-about" style="font-size: 80px;">About Me</h2>
+            </div>
+            <div class="content-about">
+                <div class="foto-wrapper">
+                    <img src="img/usama.jpeg" alt="My_Photo" class="foto">
+                </div>
+                <div>
+                    <p>Saya adalah mahasiswa Sistem Informasi di Universitas Teknologi Yogyakarta yang memiliki minat dan keahlian mendalam dalam bidang pemrograman, khususnya pengembangan website. Berpengalaman dalam menggunakan berbagai bahasa pemrograman seperti PHP dan JavaScript, saya memiliki kemampuan untuk merancang dan mengimplementasikan solusi digital yang inovatif. Sebelumnya, saya menempuh pendidikan di SMK Negeri 2 Balikpapan, jurusan Rekayasa Perangkat Lunak, yang memberikan dasar yang kuat dalam pengembangan perangkat lunak. </p>
+                    <div class="skill">
+                        <h1 class="skill-title">Keahlianku :</h1>
+                        <ul class="skill-list">
+                            <li data-level="4">
+                                <span class="label">Laravel</span>
+                                <span class="bars"></span>
+                                <span class="level-text">Expert</span>
+                            </li>
+                            <li data-level="3">
+                                <span class="label">Javascript</span>
+                                <span class="bars"></span>
+                                <span class="level-text">Spesialist</span>
+                            </li>
+                            <li data-level="2">
+                                <span class="label">Cybersecurity</span>
+                                <span class="bars"></span>
+                                <span class="level-text">Average</span>
+                            </li>
+                            <li data-level="2">
+                                <span class="label">Restful Api</span>
+                                <span class="bars"></span>
+                                <span class="level-text">Average</span>
+                            </li>
+                            <li data-level="4">
+                                <span class="label">Database</span>
+                                <span class="bars"></span>
+                                <span class="level-text">Ahli</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <a href="https://www.instagram.com/usama_fdlh/" style="color: #fff;"><i class="fa-brands fa-instagram"></i></a>
+                    <a href=" https://wa.me/6283867872230" style="color: #fff;"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="https://www.linkedin.com/in/u-f-576299260/" style="color: #fff;"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://github.com/KingUsama29" style="color: #fff;"><i class="fa-brands fa-github"></i></a>
+                </div>
+            </div>
+            
+        </div> 
+    </section>
+    <section id="creation">
+        <div class="container">
+            <h1 class="title-creation">Karya Ku</h1>
+            <div class="slider-wrapper">
+                <div class="slider">
+                    <div class="card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY0XdSg9MQH9mEH2mC8mFjQFPpeyWnOQmJqQ&s" alt="Karya 1">
+                        <h4 class="title-thumbnail">Website International School of Ngawi</h4>
+                        <p>Sebuah web yang menjadi profile dan branding bagi  International School of Ngawi </p>
+                    </div>
+                    <div class="card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIQCftkAqbgGmfoIwLAJWq9oQWjCvBj5PX04UCgZRDmXo2_D4J9hQvIOFXVUGa6gwtIGo&usqp=CAU" alt="Karya 2">
+                        <h4 class="title-thumbnail">Website Charity Orgnization for Children</h4>
+                        <p>Sebuah web donasi dari sebuah orgnanisasi peduli anak</p>
+                    </div>
+                    <div class="card">
+                        <img src="https://i.pinimg.com/736x/d3/3d/32/d33d326d8465cf9663652a4f0c426159.jpg" alt="Karya 3">
+                        <h4 class="title-thumbnail">Website E-commerce Ambalapak</h4>
+                        <p>Sebuah web e-commerce yang baru rilis pada tahun 2024</p>
+                    </div>
+                    <div class="card">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK2MPMqYPEAGMLSL2XTmSSf71A2EHqu8xkiA&s" alt="Karya 3">
+                        <h4 class="title-thumbnail">Website Music School of Pasuruan</h4>
+                        <p>Sebuah web yang menjadi profile dan branding bagi Music School of Pasuruan </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="contact">
+        <div class="container">
+          <h1 class="contact-title">Kontak Saya</h1>
+          <form class="contact-form" action="">
+            <div class="form-group">
+              <label for="nama" class="label-form">Nama</label>
+              <input type="text" id="nama" placeholder="Nama Anda" required>
+            </div>
+            <div class="form-group">
+              <label for="email" class="label-form">Email</label>
+              <input type="email" id="email" placeholder="Email Anda" required>
+            </div>
+            <div class="form-group">
+              <label for="pesan" class="label-form">Pesan</label>
+              <textarea id="pesan" placeholder="Tulis pesan Anda..." rows="6" required></textarea>
+            </div>
+            <button type="submit" class="btn-kirim">Kirim Pesan</button>
+          </form>
+      
+          <ul class="sosmed">
+              <li><a href="https://github.com/KingUsama29"><i class="fa-brands fa-github"></i></a></li>
+              <li><a href="https://www.linkedin.com/in/u-f-576299260/"><i class="fa-brands fa-linkedin"></i></a></li>
+              <li><a href=" https://wa.me/6283867872230"><i class="fa-brands fa-whatsapp"></i></a></li>
+            <li><a href="https://www.instagram.com/usama_fdlh/"><i class="fa-brands fa-instagram"></i></a></li>
+          </ul>
+        </div>
+      </section>
+      
+    
+    
+    <section id="footer">
+        <p>&copy; 2025 Usama Fadlilah. Hak cipta dilindungi.</p>
+    </section>
+
+    <script>
+        function toggleMenu() {
+            document.querySelector('.nav-menu').classList.toggle('show');
+        }
+        function updateClock() {
+            const now = new Date();
+            const hours = String(now.getHours()).padStart(2, '0');
+            const minutes = String(now.getMinutes()).padStart(2, '0');
+            const seconds = String(now.getSeconds()).padStart(2, '0');
+            document.getElementById('clock').textContent = `${hours}:${minutes}:${seconds}`;
+        }
+
+        setInterval(updateClock, 1000); 
+        updateClock(); 
+
+        document.querySelectorAll('.card').forEach(card => {
+        card.addEventListener('mousemove', (e) => {
+            const rect = card.getBoundingClientRect();
+            const x = e.clientX - rect.left;
+            const y = e.clientY - rect.top;
+            card.style.setProperty('--mouse-x', `${x}px`);
+            card.style.setProperty('--mouse-y', `${y}px`);
+        });
+        });
+
+        const foto = document.querySelector('.foto');
+        const wrapper = document.querySelector('.foto-wrapper');
+
+        wrapper.addEventListener('mousemove', (e) => {
+            const rect = wrapper.getBoundingClientRect();
+            const x = e.clientX - rect.left;
+            const y = e.clientY - rect.top;
+            const moveX = ((x / rect.width) - 0.5) * 10; // max geser 5px kanan-kiri
+            const moveY = ((y / rect.height) - 0.5) * 10; // max geser 5px atas-bawah
+
+            foto.style.transform = `translate(${moveX}px, ${moveY}px)`;
+        });
+
+        wrapper.addEventListener('mouseleave', () => {
+            foto.style.transform = `translate(0, 0)`;
+        });
+    </script>
+</body>
+</html>
